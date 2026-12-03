@@ -1,0 +1,54 @@
+#EXTM3U
+# EL SALVADOR TV PLUS - lista ampliada
+# Canales gratuitos indexados en directorios públicos; disponibilidad y geobloqueo pueden variar.
+# No incluye señales premium ni enlaces de acceso restringido.
+
+# --- EL SALVADOR: CANALES GENERALES ---
+#EXTINF:-1 tvg-id="Canal10.sv@SD" group-title="🇸🇻 El Salvador",Canal 10
+https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal11TuTV.sv@SD" group-title="🇸🇻 El Salvador",Canal 11 TuTV
+https://stream.giostreaming.app/canal11/canal11.m3u8
+#EXTINF:-1 tvg-id="Canal3Impresionante.sv@SD" group-title="🇸🇻 El Salvador",Canal 3 Impresionante
+https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
+#EXTINF:-1 tvg-id="MegavisionCanal19.sv@SD" group-title="🇸🇻 El Salvador",Megavisión Canal 19
+http://45.167.1.138:8000/play/a02b
+#EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" group-title="🇸🇻 El Salvador",Megavisión Canal 21
+https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="RTVCanal57.sv@SD" group-title="🇸🇻 El Salvador",RTV Canal 57
+https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
+#EXTINF:-1 tvg-id="SolTV.sv@SD" group-title="🇸🇻 El Salvador",SolTV
+https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
+#EXTINF:-1 tvg-id="TLPlus.sv@HD" group-title="🇸🇻 El Salvador",TL+
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
+
+# --- EL SALVADOR: CRISTIANOS ---
+#EXTINF:-1 tvg-id="AgapeTV.sv@SD" group-title="✝️ Cristianos",Ágape TV
+https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ElCaminoTV.sv@SD" group-title="✝️ Cristianos",El Camino TV
+https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8
+#EXTINF:-1 tvg-id="JFVTV.sv@SD" group-title="✝️ Cristianos",JFV TV
+https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="JosueTV.sv@SD" group-title="✝️ Cristianos",Josué TV
+https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbftuhxxs.m3u8
+#EXTINF:-1 tvg-id="TVCRET.sv@SD" group-title="✝️ Cristianos",TV CRET
+https://radiocret.net:8082/hls/tvcret.m3u8
+#EXTINF:-1 tvg-id="TVGetsemani.sv@SD" group-title="✝️ Cristianos",TV Getsemaní
+https://serversv.com:8080/hls/tvgetsemani.m3u8
+#EXTINF:-1 tvg-id="TVLeondeJuda.sv@SD" group-title="✝️ Cristianos",TV León de Judá
+https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
+
+# --- INFANTILES: CANALES GRATUITOS ---
+#EXTINF:-1 tvg-id="13Kids.cl@SD" group-title="🧸 Infantiles",13 Kids (Chile)
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
+#EXTINF:-1 tvg-id="DiosTeVeKids.hn@SD" group-title="🧸 Infantiles",Dios Te Ve Kids (Honduras)
+https://s.emisoras.tv:8081/diostevekids/index.m3u8
+#EXTINF:-1 tvg-id="LogosTVKids.es@SD" group-title="🧸 Infantiles",Logos TV Kids (España)
+https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
+
+# --- CINE FAMILIAR / CULTURAL ---
+#EXTINF:-1 tvg-id="CanalCineDios.co@SD" group-title="🎬 Cine familiar",Canal Cine Dios (Colombia)
+https://canal.mediaserver.com.co/live/cinedios.m3u8
+
+# --- NOTA ---
+# Esta lista no contiene una selección confirmada de películas comerciales 24/7.
+# Se omiten señales premium o enlaces de terceros cuya autorización no se puede confirmar.
